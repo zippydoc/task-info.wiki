@@ -1,0 +1,144 @@
+### Table of Contents 
+1. [About](https://github.com/analysis24/zippydoc/wiki/FrontendFormat-Parameter-Format-in-HeaderInfo-JSON#about)
+2. [Parameter Format](https://github.com/analysis24/zippydoc/wiki/FrontendFormat-Parameter-Format-in-HeaderInfo-JSON#parameter-format)
+3. [Additional parameters for each category](https://github.com/analysis24/zippydoc/wiki/FrontendFormat-Parameter-Format-in-HeaderInfo-JSON#additional-parameters-for-each-category)
+4. [Possible values for each additional parameter](https://github.com/analysis24/zippydoc/wiki/FrontendFormat-Parameter-Format-in-HeaderInfo-JSON#possible-values-for-each-additional-parameter)
+
+
+# About
+This describes the JSON format specifically for "frontendFormat" object in Header Info.
+
+# Parameter Format
+Example of Header Info JSON with "frontendFormat".
+```
+[
+  {
+    "colSpan": "1",
+    "isEncrypt": false,
+    "rowNumber": 1,
+    "cellValues": "Customer",
+    "headerLevel": 1,
+    "columnNumber": 1,
+    "backendFormat": null,
+    "frontendFormat": null
+  },
+  {
+    "colSpan": "2",
+    "isEncrypt": false,
+    "rowNumber": 1,
+    "cellValues": "NewColumn",
+    "headerLevel": 1,
+    "columnNumber": 2,
+    "backendFormat": null,
+    "frontendFormat": {
+      "category": "number",
+      "decimal_places": "2",
+      "use_1000_separator": "true"
+    }
+  }
+]
+```
+If "frontendFormat" is null, then Excel doesn't need to format the column.
+If it's not null, "category" key is compusory. 
+
+### possible "category" values
+```
+"number"
+"percentage"
+"currency"
+"date"
+```
+
+Other keys like "decimal_places" and "use_1000_separator" are optional depending on the "category" value.
+Below describes the "category" values and optional keys and values.
+
+# Additional parameters for each category
+
+### "number" category
+For "number" category, it has only additional "decimal_places" and "use_1000_separator" keys.
+```
+"frontendFormat": {
+  "category": "number",
+  "decimal_places": "2",
+  "use_1000_separator": "true"
+}
+```
+What values each can have is described in next chapter.
+
+### "percentage" category
+For "percentage" category, it has only additional "decimal_places" and "use_1000_separator" keys.
+```
+"frontendFormat": {
+  "category": "percentage",
+  "decimal_places": "4",
+  "use_1000_separator": "true"
+}
+```
+
+### "currency" category
+For "currency" category, it has only additional "decimal_places", "use_1000_separator" and "currency_symbol" keys.
+```
+"frontendFormat": {
+  "category": "currency",
+  "decimal_places": "2",
+  "use_1000_separator": "true",
+  "currency_symbol": "euro"
+}
+```
+
+### "date" category
+For "date" category, it has only additional "date_format" key.
+```
+"frontendFormat": {
+  "category": "date",
+  "date_format": "mm/dd/yyyy"
+}
+```
+# Possible values for each additional parameter
+
+### "decimal_places" parameter
+
+A integer between 0 and 9
+
+Example:
+```
+"decimal_places": "2"
+```
+
+### "use_1000_separator" parameter
+
+```
+"true"
+"false"
+```
+
+Example:
+```
+"use_1000_separator": "true"
+```
+
+### "currency_symbol" parameter
+
+```
+"dollar" (Excel format: $)
+"euro"   (Excel format: €)
+"pound"  (Excel format: £)
+```
+
+Example:
+```
+"currency_symbol": "dollar"
+```
+
+### "date_format" parameter
+
+```
+"mm/dd/yyyy" (Excel format: 3/14/2012)
+"D, M dd, Y" (Excel format: Wednesday, March 14, 2012)
+"yyyy-mm-dd" (Excel format: 2012-03-14)
+```
+
+Example:
+```
+"date_format": "yyyy-mm-dd"
+```
