@@ -196,7 +196,7 @@ Each uploaded table could be identified by its generatedName field
 Clone table from analysis24 database to one of processing schemas
 
 #### jdbc.uploadTable(sourceName, targetName, tableType, originalColumns)
-Method allows to upload processed table to analysis24 database. First it uploads provided table to analysis24 database. Then it alters newly created table with `id` column(as primary key). After it makes modifications in 2 database tables: `tables`, `table_columns`. If the record in `tables` table with the provided `name`, `table_type` and `owner_id`(user who called the script no need to pass it as a parameter back-end knows it from execution context) does not exists, then it creates it. Then it creates records in `table_columns` table where maps columns from newly created table to columns from `originalColumns`.
+Method allows to upload processed table to ZIPPYDOC database. First it uploads provided table to ZIPPYDOC database. Then it alters newly created table with `id` column(as primary key). After it makes modifications in 2 database tables: `tables`, `table_columns`. If the record in `tables` table with the provided `name`, `table_type` and `owner_id`(user who called the script no need to pass it as a parameter back-end knows it from execution context) does not exists, then it creates it. Then it creates records in `table_columns` table where maps columns from newly created table to columns from `originalColumns`.
 
 **Accepts**:
 1. sourceName - name of the table in processing schema.
