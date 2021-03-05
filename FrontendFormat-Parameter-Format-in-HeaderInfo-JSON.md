@@ -1,8 +1,8 @@
 ### Table of Contents 
-1. [About](https://github.com/analysis24/zippydoc/wiki/FrontendFormat-Parameter-Format-in-HeaderInfo-JSON#about)
-2. [Parameter Format](https://github.com/analysis24/zippydoc/wiki/FrontendFormat-Parameter-Format-in-HeaderInfo-JSON#parameter-format)
-3. [Additional parameters for each category](https://github.com/analysis24/zippydoc/wiki/FrontendFormat-Parameter-Format-in-HeaderInfo-JSON#additional-parameters-for-each-category)
-4. [Possible values for each additional parameter](https://github.com/analysis24/zippydoc/wiki/FrontendFormat-Parameter-Format-in-HeaderInfo-JSON#possible-values-for-each-additional-parameter)
+1. [About](#about)
+2. [Parameter Format](#parameter-format)
+3. [Additional parameters for each category](#additional-parameters-for-each-category)
+4. [Possible values for each additional parameter](#possible-values-for-each-additional-parameter)
 
 
 # About
