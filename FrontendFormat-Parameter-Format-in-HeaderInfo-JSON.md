@@ -35,11 +35,21 @@ Example of Header Info JSON with "frontendFormat".
       "decimal_places": "2",
       "use_1000_separator": "true"
     }
-  }
+  },
+  {
+    "colSpan": "1",
+    "isEncrypt": false,
+    "rowNumber": 1,
+    "cellValues": "Customer",
+    "headerLevel": 1,
+    "columnNumber": 1,
+    "backendFormat": null,
+    "frontendFormat": ""
+  },
 ]
 ```
-If "frontendFormat" is null, then Excel doesn't need to format the column.
-If it's not null, "category" key is compusory. 
+If "frontendFormat" is null or empty string(""), then Excel doesn't need to format the column.
+If it's neither null nor empty string, "category" key is compusory. 
 
 ### possible "category" values
 ```
