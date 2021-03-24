@@ -57,6 +57,7 @@ If it's neither null nor empty string, "category" key is compusory.
 "percentage"
 "currency"
 "date"
+"text"
 ```
 
 Other keys like "decimal_places" and "use_1000_separator" are optional depending on the "category" value.
@@ -104,6 +105,10 @@ For "date" category, it has only additional "date_format" key.
   "date_format": "mm/dd/yyyy"
 }
 ```
+
+### "text" category
+For "text" category, it has no additional key.
+
 # Possible values for each additional parameter
 
 ### "decimal_places" parameter
