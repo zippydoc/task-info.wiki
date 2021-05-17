@@ -6,6 +6,7 @@ The following describes tips of writing menu.
 
 These attributes can be used for textarea type
 
+```
 md-maxlength number
 The maximum number of characters allowed in this input. If this is specified, a character counter will be shown underneath the input.
 
@@ -40,3 +41,4 @@ If a textarea has the rows attribute, it will treat therows as the minimum heigh
 The textarea's height gets set on initialization, as well as while the user is typing. In certain situations (e.g. while animating) the directive might have been initialized, before the element got it's final height. In those cases, you can trigger a resize manually by broadcasting a md-resize-textarea event on the scope.
 If you want a textarea to stop growing at a certain point, you can specify the max-rows attribute.
 The textarea's bottom border acts as a handle which users can drag, in order to resize the element vertically. Once the user has resized a textarea, the autogrowing functionality becomes disabled. If you don't want a textarea to be resizeable by the user, you can add the md-no-resize attribute.
+```
