@@ -37,8 +37,12 @@ md-detect-hidden boolean
 When present, textareas will be sized properly when they are revealed after being hidden. This is off by default for performance reasons because it guarantees a reflow every digest cycle.
 
 By default the textarea grows as the user types. This can be disabled via the md-no-autogrow attribute.
-If a textarea has the rows attribute, it will treat therows as the minimum height and will continue growing as the user types. For example a textarea with rows="3" will be 3 lines of text high initially. If no rows are specified, the directive defaults to 1.
-The textarea's height gets set on initialization, as well as while the user is typing. In certain situations (e.g. while animating) the directive might have been initialized, before the element got it's final height. In those cases, you can trigger a resize manually by broadcasting a md-resize-textarea event on the scope.
+If a textarea has the rows attribute, it will treat therows as the minimum height and will continue growing as the user types. 
+For example a textarea with rows="3" will be 3 lines of text high initially. If no rows are specified, the directive defaults to 1.
+The textarea's height gets set on initialization, as well as while the user is typing. 
+In certain situations (e.g. while animating) the directive might have been initialized, before the element got it's final height. In those cases, you can trigger a resize manually by broadcasting a md-resize-textarea event on the scope.
 If you want a textarea to stop growing at a certain point, you can specify the max-rows attribute.
-The textarea's bottom border acts as a handle which users can drag, in order to resize the element vertically. Once the user has resized a textarea, the autogrowing functionality becomes disabled. If you don't want a textarea to be resizeable by the user, you can add the md-no-resize attribute.
+The textarea's bottom border acts as a handle which users can drag, in order to resize the element vertically. 
+Once the user has resized a textarea, the autogrowing functionality becomes disabled. 
+If you don't want a textarea to be resizeable by the user, you can add the md-no-resize attribute.
 ```
