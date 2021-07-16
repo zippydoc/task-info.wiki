@@ -3,6 +3,7 @@
 2. [Parameter Format](#parameter-format)
 3. [Additional parameters for each category](#additional-parameters-for-each-category)
 4. [Possible values for each additional parameter](#possible-values-for-each-additional-parameter)
+4. [Common parameters](#common-parameters)
 
 
 # About
@@ -156,4 +157,75 @@ Example:
 Example:
 ```
 "date_format": "yyyy-mm-dd"
+```
+
+# Common Parameters
+
+### `cellFontSize` parameter
+
+A integer between 0 and 100
+
+Example:
+```
+"cellFontSize": "10"
+```
+
+### `cellFontBold` parameter
+
+```
+"true"
+"false"
+```
+
+Example:
+```
+"cellFontBold": "false"
+```
+
+### `cellFontColor` parameter
+
+RGB value for text color of cells
+
+Example:
+```
+"cellFontColor": "#000000"
+```
+
+### `cellFontName` parameter
+
+Font name of cells
+
+Example:
+```
+"cellFontName": "Arial"
+```
+
+### `cellFontItalic` parameter
+
+```
+"true"
+"false"
+```
+
+Example:
+```
+"cellFontItalic": "false"
+```
+
+### `cellInteriorColor` parameter
+
+RGB value for background color of cells
+
+Example:
+```
+"cellInteriorColor": "#FFFFFF"
+```
+
+### `cellBorderColor` parameter
+
+RGB value for border color of cells
+
+Example:
+```
+"cellBorderColor": "#000000"
 ```
