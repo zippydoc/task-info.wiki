@@ -160,6 +160,7 @@ Example:
 ```
 
 # Common Parameters
+The following parameters doesn't depend on the `category` value. All the parameters are optional.
 
 ### `cellFontSize` parameter
 
