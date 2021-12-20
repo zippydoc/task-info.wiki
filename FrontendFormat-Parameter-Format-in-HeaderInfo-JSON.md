@@ -152,6 +152,15 @@ Example:
 "mm/dd/yyyy" (Excel format: 3/14/2012)
 "D, M dd, Y" (Excel format: Wednesday, March 14, 2012)
 "yyyy-mm-dd" (Excel format: 2012-03-14)
+"m.dd.yyyy" (Excel format: 3.14.2012)
+"m.dd.yy" (Excel format: 3.14.12)
+"dd.m.yyyy" (Excel format: 14.3.2012)
+"dd.m.yy" (Excel format: 14.3.12)
+"M dd, Y" (Excel format: March 14, 2012)
+"dd-mm-yyyy" (Excel format: 14-03-2012)
+"mm-dd-yyyy" (Excel format: 03-14-2012)
+"dd-mm-yy" (Excel format: 14-03-12)
+"mm-dd-yy" (Excel format: 03-14-12)
 ```
 
 Example:
