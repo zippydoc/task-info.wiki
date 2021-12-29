@@ -34,7 +34,8 @@ Example of Header Info JSON with "frontendFormat".
     "frontendFormat": {
       "category": "number",
       "decimal_places": "2",
-      "use_1000_separator": "true"
+      "use_1000_separator": "true",
+      "1000_separator": "."
     }
   },
   {
@@ -67,33 +68,36 @@ Below describes the "category" values and optional keys and values.
 # Additional parameters for each category
 
 ### "number" category
-For "number" category, it has only additional "decimal_places" and "use_1000_separator" keys.
+For "number" category, it has additional keys "decimal_places", "use_1000_separator" and "1000_separator".
 ```
 "frontendFormat": {
   "category": "number",
   "decimal_places": "2",
-  "use_1000_separator": "true"
+  "use_1000_separator": "true",
+  "1000_separator": ","
 }
 ```
 What values each can have is described in next chapter.
 
 ### "percentage" category
-For "percentage" category, it has only additional "decimal_places" and "use_1000_separator" keys.
+For "percentage" category, it has additional keys "decimal_places", "use_1000_separator" and "1000_separator".
 ```
 "frontendFormat": {
   "category": "percentage",
   "decimal_places": "4",
-  "use_1000_separator": "true"
+  "use_1000_separator": "true",
+  "1000_separator": "."
 }
 ```
 
 ### "currency" category
-For "currency" category, it has only additional "decimal_places", "use_1000_separator" and "currency_symbol" keys.
+For "currency" category, it has only additional "decimal_places", "use_1000_separator", "1000_separator" and "currency_symbol".
 ```
 "frontendFormat": {
   "category": "currency",
   "decimal_places": "2",
   "use_1000_separator": "true",
+  "1000_separator": ",",
   "currency_symbol": "euro"
 }
 ```
@@ -131,6 +135,18 @@ Example:
 Example:
 ```
 "use_1000_separator": "true"
+```
+
+### "1000_separator" parameter
+
+```
+"."
+","
+```
+
+Example:
+```
+"1000_separator": "."
 ```
 
 ### "currency_symbol" parameter
