@@ -152,9 +152,9 @@ Example:
 ### "currency_symbol" parameter
 
 ```
-"dollar" : Excel format: $
-"euro"   : Excel format: €
-"pound"  : Excel format: £
+"dollar"   : Excel format: $
+"euro"     : Excel format: €
+"pound"    : Excel format: £
 "yen"      : Excel format: ¥ (Yen, currency of Japan)
 "colon"    : Excel format: ₡ (Colón, currency of Costa Rica)
 "naira"    : Excel format: ₦ (Naira, currency of Nigeria)
