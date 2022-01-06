@@ -152,9 +152,28 @@ Example:
 ### "currency_symbol" parameter
 
 ```
-"dollar" (Excel format: $)
-"euro"   (Excel format: €)
-"pound"  (Excel format: £)
+"dollar" : Excel format: $
+"euro"   : Excel format: €
+"pound"  : Excel format: £
+"yen"      : Excel format: ¥ (Yen, currency of Japan)
+"colon"    : Excel format: ₡ (Colón, currency of Costa Rica)
+"naira"    : Excel format: ₦ (Naira, currency of Nigeria)
+"rupee"    : Excel format: ₨ (Rupee, currency of India)
+"rupie"    : Excel format: ₹ (Rupee, currency of India)
+"won"      : Excel format: ₩ (Won, currency in South Korea and North Korea)
+"hebrew"   : Excel format: ₪ (Currency of Israel)
+"dong"     : Excel format: ₫ (Currency of Vietnam)
+"kip"      : Excel format: ₭ (Kip, currency of Laos)
+"mongolia" : Excel format: ₮ (Currency of Mongolia)
+"peso"     : Excel format: ₱ (Peso, currency of the Philippines)
+"guarani"  : Excel format: ₲ (Guaraní, currency of Paraguay)
+"hryvnia"  : Excel format: ₴ (Hryvnia, currency of Ukraine)
+"tenge"    : Excel format: ₸ (Tenge, currency of Kazakhstan)
+"lira"     : Excel format: ₺ (Lira, currency of Turkey)
+"manat"    : Excel format: ₼ (Manat, currency of Azerbaijan)
+"rubles"   : Excel format: ₽ (Rubles, currency of Russia)
+"lari"     : Excel format: ₾ (Lari, currency of Georgia)
+"bitcoin"  : Excel format: ₿ (Bitcoin, crypto currency)
 ```
 
 Example:
